@@ -1,0 +1,14 @@
+[
+    {
+        "email" : "rssarkar26@gmail.com",
+        "password" : "Test@123",
+        "productName" : "ZARA COAT 3",
+        "country" : "Ind"
+    },
+    {
+        "email" : "rssarkar26@gmail.com",
+        "password" : "Test@123",
+        "productName" : "ADIDAS ORIGINAL",
+        "country" : "Ind"
+    }
+]
