@@ -3,11 +3,17 @@
 node_modules/
 
 # Generated test artifacts
-/screenshots/
-/allure-report/
-/allure-results/
-/playwright-report/
-/test-results/
-/blob-report/
+/screenshots/*
+!/screenshots/.gitkeep
+/allure-report/*
+!/allure-report/.gitkeep
+/allure-results/*
+!/allure-results/.gitkeep
+/playwright-report/*
+!/playwright-report/.gitkeep
+/test-results/*
+!/test-results/.gitkeep
+/blob-report/*
+!/blob-report/.gitkeep
 /playwright/.cache/
 /playwright/.auth/
